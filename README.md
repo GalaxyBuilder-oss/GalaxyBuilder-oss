@@ -31,15 +31,6 @@ I am a software engineer focused on designing scalable backend architectures and
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Nama Proyek 1](https://github.com/GalaxyBuilder-oss)** | Jelaskan singkat masalah yang diselesaikan & fitur utamanya. | `Spring Boot` `PostgreSQL` `Next.js` |
-| **[Nama Proyek 2](https://github.com/GalaxyBuilder-oss)** | Jelaskan arsitektur atau dampak dari proyek ini. | `.NET` `TypeScript` `AWS` |
-
----
-
 ### 📊 GitHub Activity
 
 <div align="center">
